@@ -1,0 +1,4 @@
+### Welcome to the wiki for the AntiAdmin plugin!
+This plugin is designed to publicize the use of unfair commands/cheats in Minecraft. With its easy-to-use features, AntiAdmin is a must-have plugin for **ALL** Minecraft SMPs looking for proof that their Owners/Admins aren't abusing their power.
+
+On this wiki, you will find everything you need to know to get started with AntiAdmin, including installation instructions, command usage, configuration options, and more. Whether you're a new server owner or an experienced Minecraft player, this wiki will provide you with all the information you need to use AntiAdmin effectively and keep your server safe and fair for everyone. So let's dive in and learn more about this powerful plugin!
