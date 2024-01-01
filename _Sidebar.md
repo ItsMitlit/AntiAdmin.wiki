@@ -2,6 +2,7 @@
 ## [Home][home]
 ## [Installation][installation]
 ## [Configuration][configuration]
+## [Features][features]
 
 [home]: https://github.com/ThatAlbaPerson/AntiAdmin/wiki/Home
 [installation]: https://github.com/ThatAlbaPerson/AntiAdmin/wiki/Installation
